@@ -1,0 +1,135 @@
+[
+  {
+    "nombre": "Peter",
+    "apellido": "Parker",
+    "edad": 20,
+    "poder": "Poderes arácnidos",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Tony",
+    "apellido": "Stark",
+    "edad": 48,
+    "poder": "Armadura tecnológica",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Bruce",
+    "apellido": "Wayne",
+    "edad": 35,
+    "poder": "Inteligencia y habilidades de combate",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "Clark",
+    "apellido": "Kent",
+    "edad": 30,
+    "poder": "Super fuerza y vuelo",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "Diana",
+    "apellido": "Prince",
+    "edad": "87",
+    "poder": "Fuerza sobrehumana y habilidades de combate",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "Steve",
+    "apellido": "Rogers",
+    "edad": 100,
+    "poder": "Súper soldado",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Natasha",
+    "apellido": "Romanoff",
+    "edad": 32,
+    "poder": "Habilidades de espionaje y combate",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Barry",
+    "apellido": "Allen",
+    "edad": 25,
+    "poder": "Súper velocidad",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "Wade",
+    "apellido": "Wilson",
+    "edad": 35,
+    "poder": "Regeneración acelerada",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Arthur",
+    "apellido": "Curry",
+    "edad": 32,
+    "poder": "Control del agua y fuerza sobrehumana",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "T'Challa",
+    "apellido": "Wakanda",
+    "edad": 35,
+    "poder": "Fuerza y agilidad mejoradas",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Hal",
+    "apellido": "Jordan",
+    "edad": 33,
+    "poder": "Anillo de poder",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "Scott",
+    "apellido": "Lang",
+    "edad": 30,
+    "poder": "Control de tamaño",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Jean",
+    "apellido": "Grey",
+    "edad": 29,
+    "poder": "Poderes telepáticos y telequinéticos",
+    "franquicia": "marvel"
+  },
+  {
+    "nombre": "Oliver",
+    "apellido": "Queen",
+    "edad": 34,
+    "poder": "Habilidades de arquero y combate",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "John",
+    "apellido": "Arenales",
+    "edad": 2006,
+    "poder": "Volar",
+    "franquicia": "Aula estudio "
+  },
+  {
+    "nombre": "Birhan",
+    "apellido": "Matamoros",
+    "edad": 20,
+    "poder": "Robar",
+    "franquicia": "Aula estudio"
+  },
+  {
+    "nombre": "david",
+    "apellido": "priego",
+    "edad": 20,
+    "poder": "volar",
+    "franquicia": "dc"
+  },
+  {
+    "nombre": "Romeo ",
+    "apellido": "Santos",
+    "edad": 20,
+    "poder": "Cantar",
+    "franquicia": "Musica"
+  }
+]

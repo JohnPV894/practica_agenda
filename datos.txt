@@ -1,0 +1,5 @@
+Clark,Kent,35,Superfuerza,DC
+Bruce,Wayne,40,Detective/Artes Marciales,DC
+Peter,Parker,25,Sentido Arácnido,Marvel
+Tony,Stark,38,Armadura Inteligente,Marvel
+Diana,Prince,3000,Amazonas Guerrera,DC
